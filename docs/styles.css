@@ -374,3 +374,19 @@ footer {
         gap: 16px;
     }
 }
+
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        padding: 12px 24px;
+        gap: 12px;
+    }
+    
+    nav {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
