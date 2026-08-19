@@ -173,13 +173,13 @@ nav a:hover, nav a.active {
     perspective: 1200px;
 }
 
-.hero-image-wrapper .mockup-frame {
+.hero-image-wrapper .promo-card {
     transform: rotateX(15deg) rotateY(-5deg) rotateZ(2deg);
     transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
     box-shadow: 0 40px 80px rgba(0,0,0,0.15);
 }
 
-.hero-image-wrapper:hover .mockup-frame {
+.hero-image-wrapper:hover .promo-card {
     transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
     box-shadow: 0 20px 40px rgba(0,0,0,0.1);
 }
@@ -195,6 +195,109 @@ nav a:hover, nav a.active {
     display: block;
     object-fit: cover;
     aspect-ratio: 1179 / 2556; /* standard iPhone ratio */
+}
+
+/* App Store Promo Card Styling */
+.promo-card {
+    width: 100%;
+    max-width: 340px;
+    aspect-ratio: 9 / 16;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+}
+
+.promo-title {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 800;
+    text-align: center;
+    line-height: 1.1;
+    margin-top: 40px;
+    margin-bottom: 24px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    letter-spacing: -0.02em;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.promo-card .mockup-frame {
+    width: 82%;
+    border-radius: 36px;
+    border: 10px solid #111111;
+    box-shadow: 
+        inset 0 0 0 2px #2a2a2c,
+        0 0 0 1px #333,
+        0 30px 60px rgba(0, 0, 0, 0.8),
+        0 10px 30px var(--aura);
+    margin-bottom: -100px;
+    z-index: 1;
+    transform: perspective(1000px) rotateX(2deg);
+}
+
+/* Gradient Backgrounds - Premium Dark Glow */
+.promo-indigo { background: radial-gradient(circle at 50% -10%, #4338ca 0%, #0f172a 50%, #020617 100%); --aura: rgba(67, 56, 202, 0.4); }
+.promo-emerald { background: radial-gradient(circle at 50% -10%, #059669 0%, #0f172a 50%, #020617 100%); --aura: rgba(5, 150, 105, 0.3); }
+.promo-rose { background: radial-gradient(circle at 50% -10%, #be123c 0%, #0f172a 50%, #020617 100%); --aura: rgba(190, 18, 60, 0.4); }
+.promo-amber { background: radial-gradient(circle at 50% -10%, #b45309 0%, #0f172a 50%, #020617 100%); --aura: rgba(180, 83, 9, 0.4); }
+.promo-cyan { background: radial-gradient(circle at 50% -10%, #0284c7 0%, #0f172a 50%, #020617 100%); --aura: rgba(2, 132, 199, 0.4); }
+
+/* Aura Behind Phone */
+.promo-card::after, .promo-card-mac::after {
+    content: '';
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 250px;
+    background: var(--aura);
+    filter: blur(50px);
+    border-radius: 50%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.highlight {
+    color: #a5b4fc;
+}
+
+/* Mac App Promo Card Styling */
+.promo-card-mac {
+    width: 100%;
+    max-width: 480px;
+    aspect-ratio: 4 / 3;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.15);
+    margin: 0 auto;
+    background: #020617;
+}
+
+.promo-card-mac .mockup-frame-mac {
+    width: 90%;
+    border-radius: 12px;
+    border: 8px solid #111111;
+    box-shadow: 
+        inset 0 0 0 2px #2a2a2c,
+        0 0 0 1px #333,
+        0 30px 60px rgba(0, 0, 0, 0.8),
+        0 10px 30px var(--aura);
+    margin-bottom: -150px;
+    z-index: 1;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 16 / 10;
+    transform: perspective(1000px) rotateX(2deg);
 }
 
 /* Features Section - Zig Zag */

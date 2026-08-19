@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guides - FinnInsight</title>
+    <meta name="description" content="Tutorials and guides for FinnInsight, including automation with Apple Shortcuts.">
+    <link rel="icon" type="image/png" href="assets/AppIcon.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .guides-container {
+            padding: 120px 0 80px;
+            flex: 1;
+        }
+
+        .guide-section {
+            margin-bottom: 60px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/AppIcon.png" alt="FinnInsight Icon" class="header-icon">
+                FinnInsight
+            </a>
+            <nav>
+                <a href="index.html">Overview</a>
+                <a href="guides.html" class="active">Guides</a>
+                <a href="tos.html">Terms</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="mailto:support.finninsight@gmail.com">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container guides-container">
+        <div class="document-wrapper">
+            <h1>Guides &amp; Tutorials</h1>
+            <p class="last-updated">Tips to get the most out of FinnInsight.</p>
+
+            <hr>
+
+            <div class="guide-section">
+                <h2>Automate with Apple Wallet</h2>
+                <p>Save time by automatically logging transactions right when you tap your card using Apple Pay. Link
+                    your Wallet cards to FinnInsight using Apple Shortcuts.</p>
+
+                <div style="margin-top: 30px; display: flex; flex-direction: column; gap: 40px; align-items: center;">
+                    <div style="width: 100%;">
+                        <ol
+                            style="line-height: 1.8; padding-left: 1.5rem; font-size: 1.1rem; color: var(--text-color);">
+                            <li style="margin-bottom: 0.5rem;">Open the <strong>Shortcuts</strong> app and create a new
+                                <strong>Automation</strong>.
+                            </li>
+                            <li style="margin-bottom: 0.5rem;">Select <strong>Transaction</strong> as the trigger,
+                                choose your Wallet, and set to "Run After Confirmation".</li>
+                            <li style="margin-bottom: 0.5rem;">Add a <strong>Dictionary</strong> action to map your
+                                Wallet card names to your FinnInsight card names.</li>
+                            <li style="margin-bottom: 0.5rem;">Add the <strong>Get Dictionary Value</strong> action to
+                                retrieve the matching card name for the shortcut input's "Card or Pass".</li>
+                            <li>Add the FinnInsight <strong>Add Wallet Transaction</strong> action and map the
+                                <strong>Amount</strong>, <strong>Merchant</strong>, and <strong>Card Name</strong>.
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div style="max-width: 360px; width: 100%;">
+                        <img src="assets/wallet_shortcut.png" alt="Apple Wallet Shortcut Setup" class="mockup-frame" style="aspect-ratio: auto; border-radius: 32px;">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-info">
+                <p>&copy; 2026 FinnInsight. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="tos.html">Terms of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="mailto:support.finninsight@gmail.com">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>
